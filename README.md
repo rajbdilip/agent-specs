@@ -4,13 +4,15 @@
 
 [Full Agent Spec template](04-agent-spec/Agent-Spec.md) · [Full Feature Spec template](03-feature-spec/Feature-Spec.md) · [All 18 examples](08-examples/README.md) · [Seven skills](07-skills/README.md) · [Complete index](00-start-here/Index.md)
 
+**Maintaining the kit?** Start with [AGENTS.md](AGENTS.md) for design decisions, contribution guidelines, evaluation and public sharing checks. If your assistant does not load repository instructions automatically, give it that file explicitly.
+
 ## How to use the kit
 
-Extract the whole ZIP before following relative links. Keep the directory structure. Open the Markdown in a viewer or repository. The two workflow diagrams have editable UML text and PNG copies. Nothing needs installing to read or follow the procedures. No bundled scripts, command runner or custom client is required.
+Open the repository or extract the complete download. Keep the directory structure so the relative links work. The two workflow diagrams have editable UML text and PNG copies. Nothing needs installing to read or follow the procedures. No bundled scripts, command runner or custom client is required.
 
 1. **Business and BA** · Supply [the original intent](02-business-intent/Intent.md) or an existing BRD. The BA checks if the problem is clear enough to investigate. A missing policy choice goes to its owner.
 2. **BA and peer** · Draft one [Feature Spec](03-feature-spec/Feature-Spec.md) from the intent, applicable KB and recorded decisions. A peer challenges examples, exclusions, failure paths and preserved behaviour before FEATURE READY.
-3. **Engineer and Technical Feature Owner** · Prepare one [Agent Spec](04-agent-spec/Agent-Spec.md) per bounded assignment. Bind the precise Feature Spec revision. Add repository context, applicable patterns, technical decisions, [work units and dependencies](05-work-decomposition/Standard.md), verification operations and escalation conditions.
+3. **Engineer and technical owner** · Prepare one [Agent Spec](04-agent-spec/Agent-Spec.md) per bounded assignment. Bind the precise Feature Spec revision. Add repository context, applicable patterns, technical decisions, [work units and dependencies](05-work-decomposition/Standard.md), verification operations and escalation conditions.
 4. **Independent reviewer** · Use [the eight readiness gates](07-skills/agent-spec-verification-skill/SKILL.md). At AGENT READY, the plan is sufficiently precise to implement. Separately verify the target environment and any grant before taking action.
 5. **Delivery and QA** · Execute only in an authorised environment. Collect [candidate-specific evidence](06-verification/Evidence.md), repeat integrated checks, challenge it independently and give the human reviewer a [short PR brief](06-verification/PR.md). A human decides whether to merge.
 
@@ -31,6 +33,6 @@ Extract the whole ZIP before following relative links. Keep the directory struct
 
 ## Scope of this edition
 
-23 December 2026 · Level 3 specification supplement. The 18 synthetic changes include 91 work units and 216 main verification rows. Four child specifications add 40 locally scoped checks. The examples start with no execution grants. Their readiness notes are answer keys. Their PRs demonstrate a hold with uncollected evidence. Use [the evaluation receipts](09-evaluations/Results.md) to see simulated pass and failure decisions separately.
+23 December 2026 · Standalone specification kit. The 18 synthetic changes include 91 work units and 216 main verification rows. Four child specifications add 40 locally scoped checks. The examples start with no execution grants. Their readiness notes are answer keys. Their PRs demonstrate a hold with uncollected evidence. Use [the evaluation receipts](09-evaluations/Results.md) to see simulated pass and failure decisions separately.
 
-This edition replaces the previous story-to-agent drafting route for this pilot. It keeps business and engineering ownership separate, adds explicit work decomposition and distinguishes author checks, independent review and actual proof. It can be used alongside the existing Level 3 operator kit. Delivery tools, platform-specific skill installations and live approvals are outside this archive. Templates and instructions reference patterns by role and contract. No agent vendor is required.
+The kit separates business and engineering decisions, divides work into verifiable units and distinguishes author checks, independent review and observed results. Teams can use their own delivery tools and patterns. All example policies, responsibilities and permissions are fictional. No particular organisation, implementation platform or agent is required.

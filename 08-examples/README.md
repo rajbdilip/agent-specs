@@ -1,5 +1,7 @@
 # Eighteen worked changes
 
+All examples use synthetic data. Product rules, thresholds, service and queue names, identifiers and operational decisions are invented for the exercises. References to public technologies, currencies and payment systems provide realistic test conditions. They imply no particular implementation, affiliation or institutional policy.
+
 Choose a case. Each contains 14 records and a case index. Start with the agent input or follow the complete sequence from intake. The change number scopes all local IDs. Every scenario is independent. The sizes describe change structure rather than importance.
 
 | Case | Route | Size | Units | BV | TV | Direct entry |

@@ -6,6 +6,7 @@ The case index leads to every case record. The results page links to each of the
 
 ## 00 · Start here
 
+- [AGENTS.md](../AGENTS.md) · Maintaining the kit, evaluating changes and checking public content
 - [First-run.md](../00-start-here/First-run.md) · Run the pilot without a script
 - [Quality-review.md](../00-start-here/Quality-review.md) · Review record · Agent Spec Kit 2.0.0
 
@@ -14,7 +15,7 @@ The case index leads to every case record. The results page links to each of the
 - [Flow-01.png](../01-operating-model/Flow-01.png) · From business intent to an agent-ready change
 - [Flow-02.png](../01-operating-model/Flow-02.png) · From authorised work through verification to a human decision
 - [Roles.md](../01-operating-model/Roles.md) · Decision rights and handoffs
-- [Workflow.md](../01-operating-model/Workflow.md) · End-to-end workflow · Level 3
+- [Workflow.md](../01-operating-model/Workflow.md) · End-to-end workflow
 
 ## 02 · Business intent
 

@@ -2,6 +2,8 @@
 
 Use one business outcome, one authoritative functional agreement and one implementation entry point per delivery. The primary agent input is the **Agent Spec**. It composes an exact **Feature Spec** with technical decisions, work units, tests, evidence and bounded delivery. A story can be a Jira planning unit. It is never an obligatory fourth translation.
 
+Role names describe responsibilities. In this kit, the business analyst (BA) records business decisions, the technical feature owner (TFO) is the engineer accountable for the technical plan, and quality assurance (QA) challenges the proof. Map these responsibilities to the people available on the project. The labels imply no particular reporting structure or access rights.
+
 [View the UML workflow](Workflow.md) · [Select a skill](../07-skills/README.md) · [Run a case](../00-start-here/First-run.md)
 
 | Stage | Accountable role | Inputs and output | Decision that belongs here |

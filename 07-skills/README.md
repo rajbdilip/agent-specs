@@ -22,8 +22,8 @@ Keep the full folder tree available in a read-only context. Refer to the precise
 
 **Existing work** · Start at 1, 3 or 5 to review an existing document. There is no need to regenerate a valid document to get a verdict. A validator can identify missing controls without altering the source. Use the QA procedure only once there is actual implementation evidence.
 
-## Relationship to Level 3
+## Where the kit stops
 
-The separate operator kit's feature-delivery procedure owns execution, including local work, an authorised draft PR and bounded CI follow-up. Independent verification executes challenges. PR review assists the human. This supplement supplies the seven procedures above. It neither bundles nor silently invokes older tooling. Existing story-writing and story-to-agent translations are replaced in this route by the single BA feature workflow. Older procedures and historical trials retain their original scope.
+These procedures prepare and challenge specifications and review evidence. Actual execution belongs to the authorised delivery environment. It controls local edits, build and integration checks, any draft PR and the limits on follow-up. Keep independent assessment separate and leave merge decisions with the authorised human reviewer.
 
 Metadata follows the [Agent Skills file convention](https://agentskills.io/specification). These are portable instructions. Review exact versions and confirm access in each approved client before use. Never assume metadata bypasses tool limits.

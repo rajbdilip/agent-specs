@@ -35,7 +35,7 @@ Each short example below is an original application to a payments scenario. No o
 | [NIST IR 8397](https://csrc.nist.gov/pubs/ir/8397/final) · US technical guidance | Recommends complementary techniques including threat modelling, automated checks, black-box and structural tests. | Use risk-selected negative cases and engineering checks. This is design input. Local legal, regulatory and policy owners determine mandatory controls. |
 | [Stripe Engineering, idempotency](https://stripe.com/blog/idempotency) · payments engineering example | Retry safety depends on identifying an operation when network failure obscures its result. | Ask explicitly what “same payment” means. PAY-102 chooses an exercise-specific scope and retention policy. Its exact statuses and retention are local examples. |
 
-The supplied book *Agentic Engineering* by Addy Osmani, section “Write the spec for the intent”, also argues for putting expectations and checks up front while preserving implementation choice. That supports pattern references and outcome tests here. It is a design argument, separate from empirical evaluation.
+The book *Agentic Engineering* by Addy Osmani, section “Write the spec for the intent”, also argues for putting expectations and checks up front while preserving implementation choice. That supports pattern references and outcome tests here. It is a design argument, separate from empirical evaluation.
 
 
 ## Why the delivery input includes a work graph
@@ -53,4 +53,4 @@ The [GitHub Spec Kit task instructions](https://github.com/github/spec-kit/blob/
 | One upstream policy with scoped feature decisions | Reused market policy, common entitlement or shared interface | Check the revision, applicability and local proof. A long reference with no selected rule is insufficient |
 | Existing service-owner change route | Defect, migration or upgrade with a defined baseline | Bring a product owner back in if the preservation cases expose a change in meaning |
 
-The Level 3 operator kit 0.6.0 provides the wider execution context. The [seven procedures](../07-skills/README.md) in this kit are usable on their own for preparing and reviewing specifications and assessing evidence. A separate approved executor and human reviewer still own their decisions. The [evaluation](../09-evaluations/Results.md) supports a rehearsal, with no measured comparison of throughput or production quality.
+The [seven procedures](../07-skills/README.md) in this kit are usable on their own for preparing and reviewing specifications and assessing evidence. A separate approved executor and human reviewer still own their decisions. The [evaluation](../09-evaluations/Results.md) supports a rehearsal, with no measured comparison of throughput or production quality.

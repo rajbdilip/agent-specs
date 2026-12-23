@@ -1,6 +1,6 @@
-# End-to-end workflow · Level 3
+# End-to-end workflow
 
-Use the first diagram with Business, BA and the Technical Feature Owner (TFO). Use the second when explaining work units, evidence and human review. These are UML sequence diagrams. Time moves down the page. Dashed arrows indicate optional returns for correction. Only the normal path can advance the assignment. Iterate through the affected checks after a return.
+Use the first diagram with the business owner, business analyst (BA) and engineering team. The technical owner is accountable for the plan. Use the second when explaining work units, evidence and human review. These are UML sequence diagrams. Time moves down the page. Dashed arrows indicate optional returns for correction. Only the normal path can advance the assignment. Iterate through the affected checks after a return.
 
 **Confluence transfer** · Upload the two local PNGs as page attachments and place each under its corresponding heading. Copy the explanatory paragraphs and the [roles table](Roles.md). Preserve the editable PlantUML text in an adjacent code block, or use a team-approved renderer if available. The PNGs work as ordinary images without a diagram macro. Keep the specification revision beside each diagram. Never send internal details to a public rendering service. [Atlassian image guidance](https://support.atlassian.com/confluence-cloud/docs/display-files-and-images/) · [PlantUML notation](https://plantuml.com/en/sequence-diagram).
 
@@ -21,7 +21,7 @@ autonumber
 participant "Business owner" as p0
 participant "BA" as p1
 participant "Review / QA" as p2
-participant "Engineer / TFO" as p3
+participant "Engineer / tech owner" as p3
 participant "Delivery agent" as p4
 p0 -> p1: Intent or existing BRD
 p1 -> p2: Check outcome and scope
@@ -55,7 +55,7 @@ One unit may close locally. Independent review requires evidence for the complet
 @startuml
 hide footbox
 autonumber
-participant "Engineer / TFO" as p0
+participant "Engineer / tech owner" as p0
 participant "Delivery agent" as p1
 participant "Protected CI" as p2
 participant "Independent QA" as p3
@@ -79,7 +79,7 @@ p4 -> p0: Request changes or authorise merge under repository policy
 
 ## Decision points
 
-**When a policy decision changes** the BA revises F1 and records the new authority. The TFO identifies affected units and descendants. QA repeats the required observations against the new candidate. An old technical workaround cannot silently become policy.
+**When a policy decision changes** the BA revises F1 and records the new authority. The technical owner identifies affected units and descendants. QA repeats the required observations against the new candidate. An old technical workaround cannot silently become policy.
 
 **When a unit fails** preserve the baseline and failed observation, stop its dependants and leave unrelated units eligible only within their own authority. A repair that expands scope returns to engineering review.
 
